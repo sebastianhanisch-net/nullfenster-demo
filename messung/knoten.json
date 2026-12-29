@@ -1,0 +1,249 @@
+{
+ "stellungen": 200,
+ "sortiert": [
+  {
+   "tiefe": 1,
+   "ohne": 9307,
+   "mit": 10015,
+   "ohne_ruhe": 9107,
+   "mit_ruhe": 9815,
+   "mehr": 176,
+   "median": 0.90909,
+   "gleich": 200,
+   "gleicher_zug": 200,
+   "nachsuchen": 478
+  },
+  {
+   "tiefe": 2,
+   "ohne": 58638,
+   "mit": 58935,
+   "ohne_ruhe": 53093,
+   "mit_ruhe": 53331,
+   "mehr": 107,
+   "median": 0.98835,
+   "gleich": 200,
+   "gleicher_zug": 200,
+   "nachsuchen": 1444
+  },
+  {
+   "tiefe": 3,
+   "ohne": 370125,
+   "mit": 356313,
+   "ohne_ruhe": 343531,
+   "mit_ruhe": 325881,
+   "mehr": 92,
+   "median": 1.00826,
+   "gleich": 200,
+   "gleicher_zug": 200,
+   "nachsuchen": 3186
+  },
+  {
+   "tiefe": 4,
+   "ohne": 1938593,
+   "mit": 1678851,
+   "ohne_ruhe": 1701878,
+   "mit_ruhe": 1454553,
+   "mehr": 50,
+   "median": 1.11182,
+   "gleich": 200,
+   "gleicher_zug": 199,
+   "nachsuchen": 5553
+  },
+  {
+   "tiefe": 5,
+   "ohne": 11418177,
+   "mit": 8989626,
+   "ohne_ruhe": 10444735,
+   "mit_ruhe": 8041096,
+   "mehr": 29,
+   "median": 1.19905,
+   "gleich": 200,
+   "gleicher_zug": 198,
+   "nachsuchen": 10316
+  }
+ ],
+ "unsortiert": [
+  {
+   "tiefe": 1,
+   "ohne": 10438,
+   "mit": 11516,
+   "ohne_ruhe": 10238,
+   "mit_ruhe": 11316,
+   "mehr": 189,
+   "median": 0.90625,
+   "gleich": 200,
+   "gleicher_zug": 200,
+   "nachsuchen": 509
+  },
+  {
+   "tiefe": 2,
+   "ohne": 105132,
+   "mit": 81535,
+   "ohne_ruhe": 99587,
+   "mit_ruhe": 75929,
+   "mehr": 40,
+   "median": 1.18563,
+   "gleich": 200,
+   "gleicher_zug": 200,
+   "nachsuchen": 1554
+  },
+  {
+   "tiefe": 3,
+   "ohne": 1137725,
+   "mit": 850912,
+   "ohne_ruhe": 1095321,
+   "mit_ruhe": 803953,
+   "mehr": 15,
+   "median": 1.30067,
+   "gleich": 200,
+   "gleicher_zug": 200,
+   "nachsuchen": 6685
+  },
+  {
+   "tiefe": 4,
+   "ohne": 14660793,
+   "mit": 7217163,
+   "ohne_ruhe": 14095924,
+   "mit_ruhe": 6776418,
+   "mehr": 1,
+   "median": 1.77655,
+   "gleich": 200,
+   "gleicher_zug": 200,
+   "nachsuchen": 22563
+  }
+ ],
+ "ohne_ruhesuche": [
+  {
+   "tiefe": 1,
+   "ohne": 5345,
+   "mit": 5615,
+   "ohne_ruhe": 0,
+   "mit_ruhe": 0,
+   "mehr": 120,
+   "median": 0.96296,
+   "gleich": 200,
+   "gleicher_zug": 200,
+   "nachsuchen": 270
+  },
+  {
+   "tiefe": 2,
+   "ohne": 27299,
+   "mit": 33830,
+   "ohne_ruhe": 0,
+   "mit_ruhe": 0,
+   "mehr": 185,
+   "median": 0.92453,
+   "gleich": 200,
+   "gleicher_zug": 200,
+   "nachsuchen": 1333
+  },
+  {
+   "tiefe": 3,
+   "ohne": 259176,
+   "mit": 270030,
+   "ohne_ruhe": 0,
+   "mit_ruhe": 0,
+   "mehr": 140,
+   "median": 0.93216,
+   "gleich": 200,
+   "gleicher_zug": 200,
+   "nachsuchen": 3200
+  },
+  {
+   "tiefe": 4,
+   "ohne": 1302232,
+   "mit": 1464885,
+   "ohne_ruhe": 0,
+   "mit_ruhe": 0,
+   "mehr": 161,
+   "median": 0.89561,
+   "gleich": 200,
+   "gleicher_zug": 200,
+   "nachsuchen": 7716
+  }
+ ],
+ "tabelle": [
+  {
+   "tiefe": 1,
+   "ohne": 9307,
+   "mit": 10015,
+   "ohne_ruhe": 9107,
+   "mit_ruhe": 9815,
+   "mehr": 176,
+   "median": 0.90909,
+   "gleich": 200,
+   "gleicher_zug": 200,
+   "nachsuchen": 478
+  },
+  {
+   "tiefe": 2,
+   "ohne": 58638,
+   "mit": 58113,
+   "ohne_ruhe": 53093,
+   "mit_ruhe": 52509,
+   "mehr": 104,
+   "median": 0.99336,
+   "gleich": 200,
+   "gleicher_zug": 200,
+   "nachsuchen": 1404
+  },
+  {
+   "tiefe": 3,
+   "ohne": 334729,
+   "mit": 323151,
+   "ohne_ruhe": 309271,
+   "mit_ruhe": 294097,
+   "mehr": 89,
+   "median": 1.01344,
+   "gleich": 200,
+   "gleicher_zug": 200,
+   "nachsuchen": 2604
+  },
+  {
+   "tiefe": 4,
+   "ohne": 1564999,
+   "mit": 1382683,
+   "ohne_ruhe": 1362531,
+   "mit_ruhe": 1176013,
+   "mehr": 31,
+   "median": 1.09455,
+   "gleich": 200,
+   "gleicher_zug": 199,
+   "nachsuchen": 3868
+  },
+  {
+   "tiefe": 5,
+   "ohne": 6948184,
+   "mit": 6317933,
+   "ohne_ruhe": 6237072,
+   "mit_ruhe": 5581294,
+   "mehr": 29,
+   "median": 1.07541,
+   "gleich": 200,
+   "gleicher_zug": 199,
+   "nachsuchen": 6122
+  }
+ ],
+ "aspiration": [
+  {
+   "tiefe": 4,
+   "ohne": 1938593,
+   "asp": 1611337,
+   "asp_gleich": 200,
+   "asp_fehl": 1,
+   "beide": 1641663,
+   "beide_gleich": 200,
+   "beide_fehl": 1
+  },
+  {
+   "tiefe": 5,
+   "ohne": 11418177,
+   "asp": 8464292,
+   "asp_gleich": 200,
+   "asp_fehl": 2,
+   "beide": 8736975,
+   "beide_gleich": 200,
+   "beide_fehl": 2
+  }
+ ]
+}

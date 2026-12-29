@@ -1,0 +1,110 @@
+[
+ {
+  "lauf": "Tiefe 7",
+  "tiefe": 7,
+  "grenze": 0,
+  "mit": {
+   "rfp": 127616,
+   "null_versuche": 30736,
+   "null_schnitte": 15153,
+   "fut": 1199109,
+   "lmp": 1717387,
+   "lmr_gekuerzt": 406988,
+   "pvs_nach": 10490,
+   "knoten": 2793166,
+   "erreichte_tiefe": 7.0
+  },
+  "ohne": {
+   "rfp": 125586,
+   "null_versuche": 26222,
+   "null_schnitte": 13085,
+   "fut": 1240000,
+   "lmp": 1787151,
+   "lmr_gekuerzt": 375767,
+   "pvs_nach": 0,
+   "knoten": 2842547,
+   "erreichte_tiefe": 7.0
+  }
+ },
+ {
+  "lauf": "Tiefe 9",
+  "tiefe": 9,
+  "grenze": 0,
+  "mit": {
+   "rfp": 965491,
+   "null_versuche": 225457,
+   "null_schnitte": 131325,
+   "fut": 7451920,
+   "lmp": 6901834,
+   "lmr_gekuerzt": 2163789,
+   "pvs_nach": 19699,
+   "knoten": 12993470,
+   "erreichte_tiefe": 9.0
+  },
+  "ohne": {
+   "rfp": 984148,
+   "null_versuche": 202931,
+   "null_schnitte": 118396,
+   "fut": 7763544,
+   "lmp": 7258997,
+   "lmr_gekuerzt": 2085875,
+   "pvs_nach": 0,
+   "knoten": 13579429,
+   "erreichte_tiefe": 9.0
+  }
+ },
+ {
+  "lauf": "8.000 Knoten",
+  "tiefe": 64,
+  "grenze": 8000,
+  "mit": {
+   "rfp": 66652,
+   "null_versuche": 15265,
+   "null_schnitte": 7423,
+   "fut": 619377,
+   "lmp": 1064530,
+   "lmr_gekuerzt": 223565,
+   "pvs_nach": 8782,
+   "knoten": 1600335,
+   "erreichte_tiefe": 6.0
+  },
+  "ohne": {
+   "rfp": 66293,
+   "null_versuche": 13187,
+   "null_schnitte": 6698,
+   "fut": 636485,
+   "lmp": 1080675,
+   "lmr_gekuerzt": 204918,
+   "pvs_nach": 0,
+   "knoten": 1600267,
+   "erreichte_tiefe": 5.965
+  }
+ },
+ {
+  "lauf": "50.000 Knoten",
+  "tiefe": 64,
+  "grenze": 50000,
+  "mit": {
+   "rfp": 720389,
+   "null_versuche": 174889,
+   "null_schnitte": 103904,
+   "fut": 5526673,
+   "lmp": 5506976,
+   "lmr_gekuerzt": 1668107,
+   "pvs_nach": 18891,
+   "knoten": 10000363,
+   "erreichte_tiefe": 8.305
+  },
+  "ohne": {
+   "rfp": 695832,
+   "null_versuche": 150947,
+   "null_schnitte": 90660,
+   "fut": 5491760,
+   "lmp": 5582783,
+   "lmr_gekuerzt": 1536139,
+   "pvs_nach": 0,
+   "knoten": 10000310,
+   "erreichte_tiefe": 8.29
+  }
+ }
+]
